@@ -1,83 +1,41 @@
-# CHOPPA — Personal Portfolio
+# CHOPPA / @vadikwasd
 
-> Personal portfolio of **Choppa / vadikwasd** focused on cybersecurity, programming, Linux and continuous learning.
-🌐 Portfolio:
-https://vadikwasd.github.io/choppa-portfolio/
+Моє портфоліо про навчання на спеціальності «Кібербезпека» в ЗУНУ, Linux, мережі й програмування.
 
-## About
+[Сайт](https://vadikwasd.github.io/choppa-portfolio/) · [GitHub](https://github.com/vadikwasd)
 
-This is my personal portfolio website where I showcase my:
+## Локальний перегляд
 
-* Cybersecurity journey
-* Programming skills
-* Projects
-* Education
-* Technologies I work with
-* Social profiles
+Розпакуй архів і відкрий `index.html` у браузері. Сайт працює на HTML, CSS і JavaScript. Збирати проєкт чи встановлювати пакети не потрібно.
 
-I am currently studying **Cybersecurity at West Ukrainian National University (ZUNU)** and continuously developing my skills in programming, Linux, networking and information security.
+Перша мова сайту — українська. Перемикач UA / EN зберігає вибір у локальному сховищі браузера, якщо воно доступне. У кожного розділу є власне посилання, наприклад `#projects` чи `#skills`. Клавіша Esc закриває мобільне меню.
 
-## Tech Stack
+Під аватаром можна увімкнути режим ASCII. Він накладає символи на зображення в браузері. Оригінал залишається у файлі `avatar.jpg`.
 
-* HTML
-* CSS
-* JavaScript
-* Google Fonts
-- Space Grotesk
-- JetBrains Mono
-- Instrument Serif
-* Git
-* GitHub
+## Оновлення портфоліо
 
-## Features
+- `content.js` містить тексти, навички, напрями навчання, проєкти й соцмережі. У функції `both("Український текст", "English text")` український варіант іде першим.
+- У масиві `projects` додай поля `code` і `demo` з повними HTTPS-адресами до тих проєктів, які мають публічні посилання. Поля необов’язкові. Для нового проєкту можна скопіювати перший об’єкт і замінити його дані.
+- `index.html` містить шапку, головний екран, розмітку для інших розділів і дані для попереднього перегляду посилань. Якщо змінюєш опис на головній, онови й запасний український текст у HTML.
+- `styles.css` відповідає за кольори, відступи, шрифти й адаптивний макет.
+- `app.js` керує навігацією, перекладом, перемикачем ASCII та статусом Discord.
+- `assets/` містить локальні шрифти, знак термінала й іконки соцмереж. Для зміни аватара заміни `avatar.jpg` на квадратне зображення з тією самою назвою.
 
-* Cyberpunk / hacker-inspired UI
-* Responsive design
-* Animated profile section
-* Skills visualization
-* Cybersecurity section
-* Projects showcase
-* Social media links
-* Dark neon interface
-* Interactive animations
+## Статус Discord
 
-## Development
+Коли головна сторінка видима, сайт запитує особистий статус через [Lanyard](https://github.com/Phineas/lanyard) і повторює запит через 30 секунд після відповіді. Використовується лише поле `discord_status`. Запитів до списку учасників і голосових каналів немає.
 
-The initial version of this portfolio was created with the assistance of AI-assisted development tools.
+Для статусу й зовнішніх посилань потрібен інтернет. Якщо сервіс недоступний, з’являється повідомлення «Статус недоступний». Решта інтерфейсу працює локально.
 
-The project is continuously being reviewed, customized and improved manually as I develop my web development and cybersecurity skills.
+## GitHub Pages
 
-My goal is to gradually understand, modify and expand the codebase myself rather than treating the generated code as a finished product.
+Щоб оновити [choppa-portfolio](https://github.com/vadikwasd/choppa-portfolio), розмісти вміст архіву в каталозі публікації. Збережи назви й структуру папок `assets/` та `licenses/`. Файл `index.html` має бути безпосередньо в каталозі публікації. Завантажувати сам ZIP у репозиторій не потрібно.
 
-## Project Status
+## Авторство
 
-🟢 Active development
+Автор портфоліо — CHOPPA / vadikwasd. Сайт створено й доопрацьовано з допомогою ШІ.
 
-This portfolio is a work in progress and will be continuously updated with new projects, skills, technologies and improvements.
+Шрифти Manrope, Space Grotesk і JetBrains Mono поширюються за SIL Open Font License. Іконки соцмереж — Font Awesome Free 6.7.2 від Fonticons, Inc., CC BY 4.0. Для темного тла задано білу заливку. Тексти ліцензій збережені в `licenses/`.
 
-## Roadmap
+Для роботи над дизайном використано [unslop](https://heydamir.design/unslop) від [Damir Sokolovsky](https://x.com/heydamir), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-* [x] Initial portfolio
-* [x] Cybersecurity-themed UI
-* [x] About section
-* [x] Skills section
-* [x] Projects section
-* [x] Social links
-* [ ] Add more personal projects
-* [ ] Improve animations
-* [ ] Expand cybersecurity section
-* [ ] Add more interactive elements
-* [ ] Refactor and improve code
-* [ ] Add new technologies as I learn them
-
-## Author
-
-**Choppa / vadikwasd**
-
-Cybersecurity Student
-
-GitHub: [[MY GITHUB](https://github.com/vadikwasd)]
-
----
-
-> Learning cybersecurity, one project at a time.
